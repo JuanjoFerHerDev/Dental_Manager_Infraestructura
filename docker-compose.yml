@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: dentalmanager-postgres
+    environment:
+      POSTGRES_DB: dentalmanager
+      POSTGRES_USER: dentalmanager
+      POSTGRES_PASSWORD: dentalmanager
+    ports:
+      - "5432:5432"
